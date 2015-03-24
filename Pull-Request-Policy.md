@@ -10,7 +10,7 @@ Your pull request should:
     - for a bug fix, the title must look like "SI-NNNN - don't crash when moon is in wrong phase"
     - overall, think of the first line of the commit as a description of the action performed by the commit on the code base, so use the present tense -- that also makes them easy to reuse in release notes
     - backports should be tagged as [backport], it's also nice to mention this when a commit purely refactors and is not intended to change behaviour
-    - when working on maintenance branches (e.g., 2.10.x), include [nomaster] if this commit should not be merged back into master
+    - when working on maintenance branches (e.g., 2.10.x), include [nomerge] if this commit should not be merged forward into the next release branch
   - come with tests (included in the same commit as the functional change), or explain in detail why it cannot be tested (discuss this on scala-internals first). The tests itself should:
     - be minimal, deterministic, stable (unaffected by irrelevant changes), easy to understand and review
     - have minimal dependencies: a compiler bug should not depend on, e.g. the Scala library
