@@ -15,6 +15,8 @@ Your pull request should:
     - be minimal, deterministic, stable (unaffected by irrelevant changes), easy to understand and review
     - have minimal dependencies: a compiler bug should not depend on, e.g. the Scala library
     - typically fail before your fix is applied (so we see that you are fixing a legitimate bug) and should obviously pass after your fix
+  - come with appropriate documentation
+    - for example, any API additions should include Scaladoc
   - each commit must pass the test suite (checked automatically by the build bot by running approximately `ant test-opt`) 
      - a commit is considered a unit of useful change and must thus pass the test suite
        (this way we stand a chance running git bisect later)
